@@ -30,3 +30,8 @@ double | kaskoistarkkuuden liukuluku | tarkkuus max 17 numeroa
 > :bulb: Kokonaislukuja on useita. Jos haluaa pelkästään positiivisia lukuja voi lisätä tietotyypin eteen u-kirjaimen (unsigned, etumerkitön). Tämän eteen voi vielä lisätä n-kirjaimen (native), jolloin saadaan käyttöjärjestelmän maksimi.
 
 Täydellinen dokumentaatio löytyy: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-types
+
+## Rakenteelliset tietotyypit
+
+Yksinkertaisia tietotyyppejä käytettäessä muuttujaan saatoi tallentaa yhden arvon kerrallaan. Usein kuitenkin halutaan...
+Tällöin puhutaan rakenteellisista tietotyypeistä(stuctured data type). Tärkein rakenteellinen tietotyyppi on olio. Niiden lisäksi vektorit (array) mahdollistavat useamman arvon tallentamisen samaan muuttujaan. Toisin kuin useimmissa tulkkia käyttävistä kielissä, vektorin kaikkien alkioiden (element) on oltava samaa tietotyyppiä. C# on vahvasti oliokieli, jossa vektorit luodaan samalla new-komennolla kuin oliotkin.
